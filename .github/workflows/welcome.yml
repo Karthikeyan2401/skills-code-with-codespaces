@@ -1,0 +1,16 @@
+name: Welcome
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  welcome:
+    name: Welcome
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print welcome message
+        run: echo "Welcome to GitHub Actions!"
